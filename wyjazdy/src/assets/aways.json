@@ -1043,5 +1043,137 @@
 	"type": "Ekstraklasa",
 	"silesia": 0,
 	"foreign": 0
+    },
+    {
+	"id": 96,
+	"rival": "Lech Poznań",
+	"date": "16.07.2026 19:00",
+	"score": "3-1",
+	"attendance": 37843,
+	"distance": 295.1,
+	"type": "Superpuchar Polski",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 97,
+	"rival": "Fenerbahce Stambuł",
+	"date": "21.07.2026 20:00",
+	"score": "1-0",
+	"attendance": 38604,
+	"distance": 1304.6,
+	"type": "Liga Mistrzów",
+	"silesia": 0,
+	"foreign": 1
+    },
+    {
+	"id": 98,
+	"rival": "Ferencvaros Budapeszt",
+	"date": "05.08.2026 20:15",
+	"score": "1-0",
+	"attendance": 12870,
+	"distance": 313.9,
+	"type": "Liga Europy",
+	"silesia": 0,
+	"foreign": 1
+    },
+    {
+	"id": 99,
+	"rival": "AS Monaco",
+	"date": "27.08.2026 18:45",
+	"score": "4-1",
+	"attendance": 6195,
+	"distance": 1126.7,
+	"type": "Liga Konferencji",
+	"silesia": 0,
+	"foreign": 1
+    },
+    {
+	"id": 100,
+	"rival": "Raków Częstochowa",
+	"date": "03.09.2026 18:00",
+	"score": "1-2",
+	"attendance": 5203,
+	"distance": 69.3,
+	"type": "Ekstraklasa",
+	"silesia": 1,
+	"foreign": 0
+    },
+    {
+	"id": 101,
+	"rival": "Cracovia Kraków",
+	"date": "06.09.2026 14:45",
+	"score": "0-1",
+	"attendance": 13103,
+	"distance": 98.7,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 102,
+	"rival": "Motor Lublin",
+	"date": "19.09.2026 20:15",
+	"score": "0-0",
+	"attendance": 10427,
+	"distance": 326.0,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 103,
+	"rival": "Jagiellonia Białystok",
+	"date": "10.10.2026 20:15",
+	"score": "1-3",
+	"attendance": 18026,
+	"distance": 481.5,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 104,
+	"rival": "Widzew Łódź",
+	"date": "23.10.2026 20:30",
+	"score": "1-1",
+	"attendance": 16498,
+	"distance": 195.0,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 105,
+	"rival": "Zagłębie Lubin",
+	"date": "21.11.2026 17:30",
+	"score": "2-0",
+	"attendance": 6142,
+	"distance": 238.0,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 106,
+	"rival": "Pogoń Szczecin",
+	"date": "06.12.2026 14:45",
+	"score": "0-2",
+	"attendance": 16804,
+	"distance": 510.1,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
+    },
+    {
+	"id": 107,
+	"rival": "Śląsk Wrocław",
+	"date": "12.12.2026 20:15",
+	"score": "1-1",
+	"attendance": 10840,
+	"distance": 160.7,
+	"type": "Ekstraklasa",
+	"silesia": 0,
+	"foreign": 0
     }
 ]}
